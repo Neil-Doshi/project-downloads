@@ -3,6 +3,8 @@
 Download-ready applications in one place. Choose a project below and use its
 download link—no GitHub knowledge is required.
 
+**[Open the beginner-friendly downloads website](https://neil-doshi.github.io/project-downloads/)**
+
 ## Available applications
 
 | Project | Description | Platform | Download |
